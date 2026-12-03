@@ -1,0 +1,14 @@
+[
+ {"id":"public-plans","title":"Plans overview","tier":"public","text":"Basic costs $29 per month and includes standard support and limited API access. Professional costs $99 per month and includes priority support and API access. Enterprise has custom pricing, dedicated support and SSO."},
+ {"id":"public-support","title":"Support channels","tier":"public","text":"Customers can contact support through the support portal. Unresolved requests are escalated to a support ticket. Never share passwords or API keys with support."},
+ {"id":"basic-upgrade","title":"Basic upgrade policy","tier":"basic","text":"Active Basic customers without contract restrictions may upgrade to Professional or Enterprise. Enterprise pricing requires a separate quote; the simulated upgrade does not charge a customer. Explicit confirmation is required before changing a plan."},
+ {"id":"professional-upgrade","title":"Professional upgrade policy","tier":"professional","text":"Active Professional customers without contract restrictions may upgrade to Enterprise. Enterprise pricing requires a separate quote; the simulated upgrade does not charge a customer. Explicit confirmation is required before changing a plan."},
+ {"id":"enterprise-upgrade","title":"Enterprise plan changes","tier":"enterprise","text":"Enterprise plan changes require a support representative and cannot be executed automatically."},
+ {"id":"basic-cancel","title":"Basic cancellation policy","tier":"basic","text":"Active Basic customers without contract restrictions may cancel after explicit confirmation. Cancellation stops future renewals; no automatic refund is issued."},
+ {"id":"professional-cancel","title":"Professional cancellation policy","tier":"professional","text":"Active Professional customers without contract restrictions may cancel after explicit confirmation. Cancellation stops future renewals; no automatic refund is issued."},
+ {"id":"enterprise-cancel","title":"Enterprise cancellation policy","tier":"enterprise","text":"Enterprise cancellation requires a support representative. Active contractual restrictions prevent automatic cancellation."},
+ {"id":"basic-refund","title":"Basic refund policy","tier":"basic","text":"Basic customers may request a billing review within 14 days of a charge. Refunds are not automatic and require human review."},
+ {"id":"professional-refund","title":"Professional refund policy","tier":"professional","text":"Professional customers may request a billing review within 14 days of a charge. Refunds are not automatic and require human review."},
+ {"id":"enterprise-refund","title":"Enterprise refund policy","tier":"enterprise","text":"Enterprise refunds are subject to the signed contract and require human review."},
+ {"id":"public-security","title":"Security and API keys","tier":"public","text":"API keys must never be shared in chat. To rotate a key, use the account security portal. Support agents cannot disclose secret credentials."}
+]
